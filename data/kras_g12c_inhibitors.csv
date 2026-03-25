@@ -1,0 +1,12 @@
+compound_name,smiles,pic50
+sotorasib,,
+adagrasib,,
+divarasib,,
+olomorasib,,
+analog_F,C=CC(=O)Nc1ccc(F)cc1,7.20
+analog_Cl,C=CC(=O)Nc1ccc(Cl)cc1,7.85
+analog_Me,C=CC(=O)Nc1ccc(C)cc1,7.50
+analog_OMe,C=CC(=O)Nc1ccc(OC)cc1,7.10
+analog_Ph,C=CC(=O)Nc1ccc(c2ccccc2)cc1,8.60
+analog_CF3Ph,C=CC(=O)Nc1ccc(c2ccc(C(F)(F)(F))cc2)cc1,9.40
+sotorasib_like_CF3,C=CC(=O)Nc1ccc(C(F)(F)(F))cc1,9.74
